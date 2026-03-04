@@ -1,0 +1,1 @@
+This is a simple Lottery game built using React.js
